@@ -1,5 +1,7 @@
 package application;
 
+import model.dao.DaoFactory;
+import model.dao.SellerDAO;
 import model.entities.Department;
 import model.entities.Seller;
 
@@ -13,6 +15,8 @@ public class Program {
 
         Seller seller = new Seller(21, "Bob", "bob@gmail.com", LocalDate.now(),
                 3000.00, obj);
+
+        SellerDAO sellerDAO = DaoFactory.createSellerDAO();
 
         System.out.println(seller);
 
