@@ -2,10 +2,8 @@ package application;
 
 import model.dao.DaoFactory;
 import model.dao.SellerDAO;
-import model.entities.Department;
 import model.entities.Seller;
 
-import java.time.LocalDate;
 
 public class Program {
 
@@ -13,8 +11,8 @@ public class Program {
 
         SellerDAO sellerDAO = DaoFactory.createSellerDAO();
 
+        System.out.println("=== TESTE 1: Seller findById ===");
         Seller seller = sellerDAO.findById(7);
-
         System.out.println(seller);
     }
 
