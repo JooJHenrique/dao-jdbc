@@ -18,14 +18,13 @@ public class DataBase {
         if (con == null) {
             try {
                 Properties prop = loadProperties();
-                String url = prop.getProperty("url");
+                String url = prop.getProperty("dburl");
                 con = DriverManager.getConnection(url, prop);
             }
             catch (SQLException e) {
                 throw new DataBaseException(e.getMessage());
             }
         }
-
         return con;
     }
 
